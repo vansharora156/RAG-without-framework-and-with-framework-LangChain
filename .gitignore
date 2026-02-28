@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Vector Stores & Data
+*.index
+faiss_index/
+data/
+langchain_rag/data/
+vector_store.index
+metadata.json
+
+# Logs
+*.log
+
+# Project specific
+create_docx.py
